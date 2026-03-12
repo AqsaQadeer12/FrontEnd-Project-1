@@ -18,84 +18,96 @@ function Category() {
         <div className="flex flex-wrap -m-2">
           {/* Left Column */}
           <div className="flex flex-wrap w-full md:w-1/2">
-            <div className="relative w-1/2 p-2 h-48 overflow-hidden rounded-lg group cursor-pointer">
-              <img
-                src="photo-15.jpg"
-                alt="Footwear"
-                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
-              <div className="absolute bottom-4 left-4 text-white z-10">
-                <h2 className="text-xl font-bold">Footwear</h2>
-                <p>60 Products</p>
+            <div className="relative w-1/2 p-2 group cursor-pointer">
+              <div className="aspect-w-1 aspect-h-1 overflow-hidden rounded-lg">
+                <img
+                  src="photo-15.jpg"
+                  alt="Footwear"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
+                <div className="absolute bottom-4 left-4 text-white z-10">
+                  <h2 className="text-xl font-bold">Footwear</h2>
+                  <p>60 Products</p>
+                </div>
               </div>
             </div>
 
-            <div className="relative w-1/2 p-2 h-48 overflow-hidden rounded-lg group cursor-pointer">
-              <img
-                src="photo-14.jpg"
-                alt="Fashion Bag"
-                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
-              <div className="absolute bottom-4 left-4 text-white z-10">
-                <h2 className="text-xl font-bold">Fashion Bag</h2>
-                <p>20 Products</p>
+            <div className="relative w-1/2 p-2 group cursor-pointer">
+              <div className="aspect-w-1 aspect-h-1 overflow-hidden rounded-lg">
+                <img
+                  src="photo-14.jpg"
+                  alt="Fashion Bag"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
+                <div className="absolute bottom-4 left-4 text-white z-10">
+                  <h2 className="text-xl font-bold">Fashion Bag</h2>
+                  <p>20 Products</p>
+                </div>
               </div>
             </div>
 
-            <div className="relative w-full p-2 h-48 overflow-hidden rounded-lg group cursor-pointer">
-              <img
-                src="photo-10.jpg"
-                alt="Cloths"
-                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
-              <div className="absolute bottom-4 left-4 text-white z-10">
-                <h2 className="text-xl font-bold">Cloths</h2>
-                <p>80 Products</p>
+            <div className="relative w-full p-2 group cursor-pointer">
+              <div className="aspect-w-2 aspect-h-1 overflow-hidden rounded-lg">
+                <img
+                  src="photo-10.jpg"
+                  alt="Cloths"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
+                <div className="absolute bottom-4 left-4 text-white z-10">
+                  <h2 className="text-xl font-bold">Cloths</h2>
+                  <p>80 Products</p>
+                </div>
               </div>
             </div>
           </div>
 
           {/* Right Column */}
           <div className="flex flex-wrap w-full md:w-1/2">
-            <div className="relative w-full p-2 h-48 overflow-hidden rounded-lg group cursor-pointer">
-              <img
-                src="photo-13.jpg"
-                alt="Women Special Jewelry"
-                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
-              <div className="absolute bottom-4 left-4 text-white z-10">
-                <h2 className="text-xl font-bold">Women Special Jewelry</h2>
-                <p>19 Products</p>
+            <div className="relative w-full p-2 group cursor-pointer">
+              <div className="aspect-w-2 aspect-h-1 overflow-hidden rounded-lg">
+                <img
+                  src="photo-13.jpg"
+                  alt="Women Special Jewelry"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
+                <div className="absolute bottom-4 left-4 text-white z-10">
+                  <h2 className="text-xl font-bold">Women Special Jewelry</h2>
+                  <p>19 Products</p>
+                </div>
               </div>
             </div>
 
-            <div className="relative w-1/2 p-2 h-48 overflow-hidden rounded-lg group cursor-pointer">
-              <img
-                src="photo-16.jpg"
-                alt="Necklace"
-                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
-              <div className="absolute bottom-4 left-4 text-white z-10">
-                <h2 className="text-xl font-bold">Necklace</h2>
-                <p>20 Products</p>
+            <div className="relative w-1/2 p-2 group cursor-pointer">
+              <div className="aspect-w-1 aspect-h-1 overflow-hidden rounded-lg">
+                <img
+                  src="photo-16.jpg"
+                  alt="Necklace"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
+                <div className="absolute bottom-4 left-4 text-white z-10">
+                  <h2 className="text-xl font-bold">Necklace</h2>
+                  <p>20 Products</p>
+                </div>
               </div>
             </div>
 
-            <div className="relative w-1/2 p-2 h-48 overflow-hidden rounded-lg group cursor-pointer">
-              <img
-                src="photo-17.jpg"
-                alt="Watch"
-                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
-              <div className="absolute bottom-4 left-4 text-white z-10">
-                <h2 className="text-xl font-bold">Watch</h2>
-                <p>80 Products</p>
+            <div className="relative w-1/2 p-2 group cursor-pointer">
+              <div className="aspect-w-1 aspect-h-1 overflow-hidden rounded-lg">
+                <img
+                  src="photo-17.jpg"
+                  alt="Watch"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition"></div>
+                <div className="absolute bottom-4 left-4 text-white z-10">
+                  <h2 className="text-xl font-bold">Watch</h2>
+                  <p>80 Products</p>
+                </div>
               </div>
             </div>
           </div>
