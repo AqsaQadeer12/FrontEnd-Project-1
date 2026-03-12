@@ -29,8 +29,6 @@ function App() {
             </>
           }
         />
-
-        {/* Shop Page */}
         <Route path="/categories" element={<Category />} />
          <Route path="/new-arrivals" element={<Shops />} />
         <Route path="/contact" element={<Contact />} />
